@@ -1,0 +1,89 @@
+/* CV em duas colunas — página à esquerda, competências à direita.
+   As regras de impressão preservam as duas colunas em A4. */
+.cv-sheet { padding: 16mm 18mm 14mm; }
+.cv-meta-top { padding-bottom: 9px; font-size: 8px; }
+.cv-identity { margin-top: 16px; align-items: start; }
+.cv-identity h1 { font-size: 31px; line-height: 1.06; letter-spacing: -.055em; }
+.cv-identity p { font-size: 9.4px; line-height: 1.4; max-width: 470px; }
+.cv-mark { font-size: 30px; padding-left: 14px; color: #172033; }
+.cv-contactos { padding: 12px 0 14px; font-size: 9px; }
+.cv-columns { display:grid; grid-template-columns: minmax(0,1.7fr) minmax(0,.95fr); gap:24px; margin-top:20px; align-items:start; }
+.cv-main-column,.cv-sidebar { min-width:0; }
+.cv-sidebar { border-left:1px solid #dce4eb; padding-left:24px; }
+.cv-section { margin-bottom:21px; break-inside:avoid; }
+.cv-section h2 { margin:0 0 10px; padding-bottom:6px; font-size:10.3px; line-height:1.35; letter-spacing:.055em; text-transform:none; color:#176b78; border-bottom:1px solid #dce4eb; }
+.cv-section>p { font-size:9.8px; line-height:1.58; }
+.cv-entry { margin-bottom:13px; break-inside:avoid; }
+.cv-entry h3 { font-size:10.2px; line-height:1.38; margin:0 0 3px; }
+.cv-entry-sub { margin:0 0 3px; font-size:8.8px; line-height:1.35; }
+.cv-entry-date { display:block; margin:0 0 4px; font-size:8.1px; line-height:1.35; color:#607389; white-space:normal; }
+.cv-entry-description { font-size:9px; line-height:1.48; }
+.cv-entry-tech { font-size:8.4px; line-height:1.45; margin-top:3px; }
+.cv-skills-grid { display:block; }
+.cv-skill-item { margin:0 0 14px; font-size:9px; line-height:1.48; }
+.cv-skill-item strong { display:block; font-size:9.2px; color:#172033; margin-bottom:3px; }
+.cv-skill-item p { margin:0; color:#405164; }
+.cv-aside-list { margin:0; padding-left:15px; font-size:9px; line-height:1.65; color:#405164; }
+.cv-aside-list li { margin-bottom:4px; padding-left:1px; }
+.cv-aside-list li::marker { color:#176b78; }
+.cv-languages p { margin:0 0 5px; font-size:9px; line-height:1.55; color:#405164; }
+@media screen and (max-width:700px){
+  .cv-sheet{ width:calc(100% - 24px); min-height:0; padding:25px 22px; margin-bottom:20px; }
+  .cv-toolbar{height:auto;min-height:66px;padding:12px;flex-wrap:wrap;gap:9px;}
+  .cv-columns{grid-template-columns:1fr;gap:12px;}
+  .cv-sidebar{border-left:0;border-top:1px solid #dce4eb;padding:18px 0 0;}
+  .cv-identity h1{font-size:27px;}
+  .cv-mark{font-size:26px;}
+}
+@page { size:A4; margin:0; }
+@media print {
+  html, body.cv-page { margin:0!important; background:#fff!important; color:#172033!important; print-color-adjust:exact!important; -webkit-print-color-adjust:exact!important; }
+  .cv-toolbar, .cv-instruction, .skip-link { display:none!important; }
+  .cv-sheet{ width:210mm!important; min-height:297mm!important; height:auto!important; margin:0!important; padding:15mm 18mm 11mm!important; box-shadow:none!important; }
+  .cv-columns{ display:grid!important; grid-template-columns:minmax(0,1.7fr) minmax(0,.95fr)!important; gap:20px!important; margin-top:15px!important; }
+  .cv-sidebar{border-left:1px solid #dce4eb!important;border-top:0!important;padding:0 0 0 20px!important;}
+  .cv-section{margin-bottom:17px!important;}
+  .cv-entry{margin-bottom:10px!important;}
+  .cv-section h2{margin-bottom:7px!important;}
+  .cv-skill-item{margin-bottom:12px!important;}
+}
+
+/* Melhoria de legibilidade do currículo e espaço da página A4 */
+.cv-identity h1{font-size:34px}
+.cv-identity p{font-size:10.1px;line-height:1.55}
+.cv-contactos{font-size:9.7px;gap:6px 18px;line-height:1.6;overflow-wrap:anywhere}
+.cv-example-label{color:#9b5d2b;font-size:8px;font-weight:700;letter-spacing:.11em;margin:7px 0 0}
+.cv-section{margin-bottom:25px}
+.cv-section h2{font-size:11px;margin-bottom:12px}
+.cv-section>p{font-size:10.3px;line-height:1.65}
+.cv-entry{margin-bottom:16px}
+.cv-entry h3{font-size:10.8px}
+.cv-entry-sub{font-size:9.5px;line-height:1.45}
+.cv-entry-date{font-size:9px}
+.cv-entry-description{font-size:9.6px;line-height:1.55}
+.cv-entry-tech{font-size:9.1px;line-height:1.5}
+.cv-skill-item{font-size:9.6px;line-height:1.55;margin-bottom:15px}
+.cv-skill-item strong{font-size:9.8px}
+.cv-aside-list,.cv-languages p{font-size:9.7px;line-height:1.7}
+.cv-ats-link{font-size:12px;font-weight:700;color:#176b78}
+@media screen and (max-width:700px){.cv-example-label{font-size:8px}.cv-ats-link{display:none}}
+@media print{
+ .cv-sheet{padding:17mm 18mm 15mm!important}
+ .cv-identity{margin-top:16px!important}
+ .cv-columns{gap:22px!important;margin-top:22px!important}
+ .cv-sidebar{padding-left:22px!important}
+ .cv-section{margin-bottom:22px!important}
+ .cv-section h2{margin-bottom:10px!important}
+ .cv-entry{margin-bottom:14px!important}
+ .cv-entry-description{font-size:9.6px!important;line-height:1.55!important}
+ .cv-contactos{padding:11px 0 10px!important}
+}
+
+/* Revisão final: pequeno reforço tipográfico para leitura em A4 sem alterar a estrutura. */
+@media print{
+ .cv-section>p{font-size:10.65px!important;line-height:1.58!important}
+ .cv-entry h3{font-size:11.1px!important}
+ .cv-entry-description{font-size:10.05px!important;line-height:1.5!important}
+ .cv-entry-sub{font-size:9.7px!important}
+ .cv-aside-list,.cv-languages p,.cv-skill-item{font-size:10px!important}
+}

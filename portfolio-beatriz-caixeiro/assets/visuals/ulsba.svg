@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Conceito de mapa e planeamento geográfico">
+<rect width="1200" height="675" fill="#EAF4F3"/><circle cx="1056" cy="125" r="277" fill="#D2E9E7" opacity=".7"/>
+<rect x="70" y="53" width="1060" height="568" rx="19" fill="#FFFFFF" stroke="#D3E2E5" stroke-width="2"/>
+<path d="M89 53 H1111 Q1130 53 1130 72 V117 H70 V72 Q70 53 89 53" fill="#F8FAFB"/>
+<circle cx="106" cy="85" r="7" fill="#DEEBED"/><circle cx="131" cy="85" r="7" fill="#DEEBED"/><circle cx="156" cy="85" r="7" fill="#DEEBED"/>
+<text x="196" y="91" fill="#6A8190" font-family="Arial" font-size="17" font-weight="700">PLATAFORMA / GEOLOCALIZAÇÃO</text>
+<rect x="71" y="117" width="284" height="503" fill="#F6FAFB"/>
+<text x="104" y="162" font-family="Arial" fill="#286B77" font-weight="800" font-size="18" letter-spacing="2">PLANEAMENTO</text>
+<text x="104" y="205" font-family="Arial" fill="#1E374A" font-weight="800" font-size="30">Visitas e rotas</text>
+<rect x="104" y="245" width="219" height="63" fill="#FFFFFF" rx="12" stroke="#DCE7EA"/>
+<circle cx="134" cy="275" r="11" fill="#4C9EA0"/>
+<rect x="155" y="263" width="128" height="9" rx="4" fill="#B7CDD1"/>
+<rect x="155" y="281" width="92" height="7" rx="3" fill="#DFE9EB"/>
+<rect x="104" y="323" width="219" height="63" fill="#FFFFFF" rx="12" stroke="#DCE7EA"/>
+<circle cx="134" cy="355" r="11" fill="#D6A36E"/>
+<rect x="155" y="343" width="128" height="9" rx="4" fill="#B7CDD1"/>
+<rect x="155" y="361" width="79" height="7" rx="3" fill="#DFE9EB"/>
+<rect x="104" y="402" width="219" height="63" fill="#FFFFFF" rx="12" stroke="#DCE7EA"/>
+<circle cx="134" cy="433" r="11" fill="#8C9FCA"/>
+<rect x="155" y="421" width="128" height="9" rx="4" fill="#B7CDD1"/>
+<rect x="155" y="439" width="105" height="7" rx="3" fill="#DFE9EB"/>
+<rect x="380" y="140" width="720" height="438" rx="13" fill="#E7F2F1"/>
+<path d="M391 225 Q490 130 610 236 T910 204 T1120 265" stroke="#FAFFFD" stroke-width="26" fill="none"/>
+<path d="M389 414 Q517 488 610 379 T868 411 T1110 332" stroke="#FAFFFD" stroke-width="21" fill="none"/>
+<path d="M425 135 Q481 285 532 316 T700 592" stroke="#D7E8E5" stroke-width="29" fill="none"/>
+<path d="M761 126 Q735 246 846 321 T910 577" stroke="#D5E6E3" stroke-width="27" fill="none"/>
+<path d="M463 499 Q565 442 632 361 T892 275" stroke="#247987" stroke-width="8" stroke-dasharray="16 12" fill="none" stroke-linecap="round"/>
+<g fill="#FFFFFF" stroke="#247987" stroke-width="8"><circle cx="463" cy="499" r="20"/><circle cx="632" cy="361" r="20"/><circle cx="892" cy="275" r="20"/></g>
+<circle cx="632" cy="361" r="8" fill="#247987"/>
+<rect x="852" y="466" rx="11" width="226" height="75" fill="#FFFFFF"/>
+<circle cx="882" cy="501" r="11" fill="#247987"/><rect x="907" y="489" width="131" height="10" rx="5" fill="#A9C6CB"/><rect x="907" y="508" width="93" height="8" rx="4" fill="#E2ECEE"/>
+<text x="1109" y="595" text-anchor="end" font-size="13" fill="#91A8AF" font-family="Arial" letter-spacing="2">CONCEITO DE INTERFACE</text></svg>

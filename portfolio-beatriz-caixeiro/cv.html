@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Curriculum Vitae de Beatriz Caixeiro — Engenharia Informática">
+  <meta name="theme-color" content="#f7f8fa">
+  <title>CV · Beatriz Caixeiro</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="cv-layout.css">
+  <script src="conteudo.js" defer></script>
+  <script src="cv.js" defer></script>
+</head>
+<body class="cv-page">
+  <a class="skip-link" href="#cv-conteudo">Saltar para o CV</a>
+  <div class="cv-toolbar">
+    <a href="index.html#curriculo">← Voltar ao portefólio</a>
+    <div class="cv-toolbar-right">
+      <a class="cv-pdf-link" href="assets/cv-beatriz-caixeiro.pdf" target="_blank" rel="noopener">Abrir PDF ↗</a>
+      <button id="cv-print" type="button" class="button button-primary">Imprimir / Guardar PDF ↗</button>
+    </div>
+  </div>
+  <main id="cv-conteudo" class="cv-sheet">
+    <header class="cv-header">
+      <div class="cv-meta-top">CURRICULUM VITAE <span>ENGENHARIA INFORMÁTICA</span></div>
+      <div class="cv-identity">
+        <div>
+          <h1 id="cv-nome">Beatriz Caixeiro</h1>
+          <p id="cv-funcao"></p>
+        </div>
+        <span class="cv-mark" aria-hidden="true">BC<span>.</span></span>
+      </div>
+      <div id="cv-contactos" class="cv-contactos"></div>
+      <p id="cv-exemplos" class="cv-example-label" hidden>CONTACTOS DE EXEMPLO · SUBSTITUIR ANTES DE PUBLICAR OU ENVIAR</p>
+    </header>
+
+    <div class="cv-columns">
+      <div class="cv-main-column">
+        <section class="cv-section">
+          <h2>Perfil profissional</h2>
+          <p id="cv-perfil"></p>
+        </section>
+        <section class="cv-section">
+          <h2>Experiência</h2>
+          <div id="cv-experiencia"></div>
+        </section>
+        <section class="cv-section">
+          <h2>Formação académica</h2>
+          <div id="cv-formacao"></div>
+        </section>
+        <section class="cv-section">
+          <h2>Projetos relevantes</h2>
+          <div id="cv-projetos"></div>
+        </section>
+      </div>
+      <aside class="cv-sidebar" aria-label="Competências e informações complementares">
+        <section class="cv-section cv-skills">
+          <h2>Competências técnicas</h2>
+          <div id="cv-competencias"></div>
+        </section>
+        <section class="cv-section">
+          <h2>Áreas de interesse</h2>
+          <ul class="cv-aside-list" id="cv-interesses"></ul>
+        </section>
+        <section class="cv-section">
+          <h2>Idiomas</h2>
+          <div id="cv-idiomas" class="cv-languages"></div>
+        </section>
+        <section class="cv-section">
+          <h2>Competências transversais</h2>
+          <ul class="cv-aside-list" id="cv-transversais"></ul>
+        </section>
+      </aside>
+    </div>
+  </main>
+
+</body>
+</html>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Ilustração conceptual de galeria de filmes da MoviesApp">
+<rect width="1200" height="675" fill="#E9EEF3"/><circle cx="1056" cy="125" r="277" fill="#E2E7EF" opacity=".7"/>
+<rect x="70" y="53" width="1060" height="568" rx="19" fill="#FFFFFF" stroke="#D3E2E5" stroke-width="2"/>
+<path d="M89 53 H1111 Q1130 53 1130 72 V117 H70 V72 Q70 53 89 53" fill="#F8FAFB"/>
+<circle cx="106" cy="85" r="7" fill="#DEEBED"/><circle cx="131" cy="85" r="7" fill="#DEEBED"/><circle cx="156" cy="85" r="7" fill="#DEEBED"/>
+<text x="196" y="91" fill="#6A8190" font-family="Arial" font-size="17" font-weight="700">APLICAÇÕES / ANDROID + WEB</text>
+<rect x="96" y="142" width="969" height="411" rx="18" fill="#1F293A"/>
+<text x="137" y="192" font-family="Arial" fill="#F7FBFF" font-size="27" font-weight="800">MoviesApp</text>
+<text x="137" y="226" font-family="Arial" fill="#B9C6D2" font-size="16">Explorar filmes</text>
+<rect x="135" y="258" width="270" height="235" rx="14" fill="#4D6D78"/>
+<path d="M135 427 L210 332 L262 388 L309 308 L405 421 L405 493 L135 493Z" fill="#8EB4AE" opacity=".75"/>
+<circle cx="224" cy="316" r="27" fill="#F2DBB5" opacity=".85"/>
+<rect x="428" y="258" width="270" height="235" rx="14" fill="#6D626B"/>
+<path d="M428 448 L484 370 L533 422 L603 308 L698 455 L698 493 L428 493Z" fill="#C29A95" opacity=".85"/>
+<circle cx="628" cy="311" r="26" fill="#F2D0A8" opacity=".8"/>
+<rect x="722" y="258" width="268" height="235" rx="14" fill="#375D77"/>
+<path d="M722 457 L796 368 L856 423 L902 335 L990 431 L990 493 L722 493Z" fill="#7EA8C2" opacity=".8"/>
+<circle cx="800" cy="323" r="29" fill="#E8D8C1" opacity=".8"/>
+<g fill="#D9E3EC"><rect x="135" y="504" width="210" height="9" rx="4"/><rect x="428" y="504" width="192" height="9" rx="4"/><rect x="722" y="504" width="185" height="9" rx="4"/></g>
+<text x="1109" y="595" text-anchor="end" font-size="13" fill="#91A8AF" font-family="Arial" letter-spacing="2">CONCEITO DE INTERFACE</text></svg>
