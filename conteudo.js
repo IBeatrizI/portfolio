@@ -148,11 +148,7 @@ window.PORTFOLIO = {
       cvTecnologias: ["Requisitos", "Wireframes", "Modelação de dados"],
       link: "https://github.com/IBeatrizI/DAW-2627"
     }
-  ],
-  video: {
-    disponivel: true,
-    url: "assets/videos/apresentacao.mp4"
-  }
+  ]
 };
 
 /* Conteúdo adicional das páginas individuais de projeto.

@@ -80,20 +80,5 @@
   }
   setHTML('#links-contacto',contacts.join('')+(demo?'<p class="example-contact-note"></p>':''));
   if(!contacts.length)setHTML('#links-contacto','<p class="contact-pending">Contactos profissionais disponíveis brevemente.</p>');
-  const video = d.video || {};
-  const vc = $('#video-container');
-
-  if (video.disponivel && vc) {
-    vc.innerHTML = `
-      <video
-        controls
-        preload="metadata"
-        playsinline
-        poster="assets/visuals/video-capa.jpg"
-        style="width:100%;border-radius:12px;"
-      >
-        <source src="assets/videos/apresentacao.mp4" type="video/mp4">
-        O teu navegador não suporta a reprodução deste vídeo.
-      </video>
-    `;
-  })();
+  // O vídeo está integrado diretamente em index.html para funcionar mesmo sem JavaScript.
+})();
