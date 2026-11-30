@@ -150,8 +150,8 @@ window.PORTFOLIO = {
     }
   ],
   video: {
-    disponivel: false,
-    url: "" // Adiciona mais tarde a ligação https://... do pitch de 1 minuto
+    disponivel: true,
+    url: "assets/videos/apresentacao.mp4"
   }
 };
 
