@@ -10,16 +10,16 @@ window.PORTFOLIO = {
   funcao: "Finalista de Engenharia Informática",
   instituicao: "Universidade Politécnica de Beja · Escola Superior de Tecnologia e de Gestão",
   anoLetivo: "2026/2027",
-  titulo: "Desenvolvimento de software, aplicações web e sistemas de informação.",
-  resumo: "Sou finalista da Licenciatura em Engenharia Informática na Universidade Politécnica de Beja, após ter concluído o CTeSP de Tecnologias Web e Dispositivos Móveis. No estágio curricular em Desenvolvimento Web na Waymotion, trabalhei numa aplicação para consulta e visualização de indicadores de sustentabilidade. Atualmente, aprofundo competências em desenvolvimento de software, modelação de dados e sistemas de informação através de projetos académicos.",
-  cvPerfil: "Finalista de Engenharia Informática, com CTeSP em Tecnologias Web e Dispositivos Móveis. Experiência de estágio curricular em Desenvolvimento Web na Waymotion, com React, Spring Boot, PostgreSQL e Docker. Interesse em desenvolvimento de software, bases de dados e aplicações web.",
+  titulo: "Bases de dados, desenvolvimento web, desenvolvimento de software e análise e modelação de dados.",
+  resumo: "Sou finalista da Licenciatura em Engenharia Informática na Universidade Politécnica de Beja, após ter concluído o CTeSP de Tecnologias Web e Dispositivos Móveis. No estágio curricular em Desenvolvimento Web na Waymotion, trabalhei numa aplicação para consulta e visualização de indicadores de sustentabilidade. Atualmente, aprofundo competências em bases de dados, desenvolvimento web e de software, bem como em análise e modelação de dados, através de projetos académicos.",
+  cvPerfil: "Finalista de Engenharia Informática, com CTeSP em Tecnologias Web e Dispositivos Móveis. Experiência de estágio curricular em Desenvolvimento Web na Waymotion, com React, Spring Boot, PostgreSQL e Docker. Interesse em bases de dados, desenvolvimento web, desenvolvimento de software e análise e modelação de dados.",
   sobre: [
     "O meu interesse pela tecnologia e pela resolução de problemas levou-me a concluir o CTeSP em Tecnologias Web e Dispositivos Móveis e a prosseguir para a Licenciatura em Engenharia Informática, que atualmente frequento no último ano, na Universidade Politécnica de Beja.",
-    "Ao longo do meu percurso académico, desenvolvi um particular interesse pelas bases de dados, pelos sistemas de informação e pelo desenvolvimento de soluções tecnológicas que respondam a necessidades concretas. O estágio curricular em Desenvolvimento Web na Waymotion permitiu-me aplicar os conhecimentos adquiridos em contexto empresarial, compreender as diferentes etapas do desenvolvimento de uma aplicação e reforçar a minha autonomia, capacidade de adaptação e resolução de problemas.",
+    "Ao longo do meu percurso académico, desenvolvi um particular interesse pelas bases de dados, pela análise e modelação de dados e pelo desenvolvimento web e de software, com foco na criação de soluções tecnológicas que respondam a necessidades concretas. O estágio curricular em Desenvolvimento Web na Waymotion permitiu-me aplicar os conhecimentos adquiridos em contexto empresarial, compreender as diferentes etapas do desenvolvimento de uma aplicação e reforçar a minha autonomia, capacidade de adaptação e resolução de problemas.",
     "A participação em projetos académicos individuais e de equipa tem-me permitido consolidar competências técnicas e desenvolver uma abordagem de trabalho assente no rigor, na organização, no pensamento analítico e na colaboração. Valorizo a aprendizagem contínua e a capacidade de compreender um problema antes de desenvolver a respetiva solução.",
     "Procuro oportunidades profissionais que me permitam aprofundar conhecimentos, assumir novos desafios e contribuir para o desenvolvimento de soluções tecnológicas úteis, eficientes e bem estruturadas, num ambiente que valorize a colaboração e a evolução profissional."
   ],
-  interesses: ["Bases de dados", "Sistemas de informação", "Desenvolvimento de software", "Aplicações web", "Análise e modelação de dados"],
+  interesses: ["Bases de dados", "Desenvolvimento web", "Desenvolvimento de software", "Análise e modelação de dados"],
   contactos: {
     email: "bcaixeiro0@gmail.com",
     github: "https://github.com/IBeatrizI",
